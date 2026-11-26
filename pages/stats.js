@@ -1,6 +1,6 @@
 // import Link from '@/components/Link'
 import Analytics from 'components/metrics/Analytics'
-import Twitter from '@/components/metrics/Twitter'
+import XMetric from '@/components/metrics/X'
 import GithubPersonal from '@/components/metrics/GithubPersonal'
 import GitHub from '@/components/metrics/Github'
 import siteMetadata from '@/data/siteMetadata'
@@ -13,7 +13,7 @@ export default function Stats() {
     <>
       <PageSEO
         title={`Stats - ${siteMetadata.author}`}
-        description="Statistics about my blog, Github, Twitter and more"
+        description="Statistics about my blog, GitHub, X and more"
       />
       <div className="mx-auto max-w-2xl overflow-hidden">
         <div className="space-y-2 pb-8 pt-6 md:space-y-5 ">
@@ -21,8 +21,8 @@ export default function Stats() {
             Stats
           </h1>
           <p className="text-md leading-7 text-blush-muted dark:text-gray-400">
-            I use this dashboard to track various metrics across platforms like Spotify, Twitter,
-            GitHub, and more.
+            I use this dashboard to track various metrics across platforms like Spotify, X, GitHub,
+            and more.
           </p>
         </div>
         <div className="pt-2">
@@ -31,11 +31,11 @@ export default function Stats() {
             <GitHub />
           </div>
           <div className="grid w-full grid-cols-1 gap-4 py-2  sm:grid-cols-2">
-            <Twitter type="followers" />
-            <Twitter type="following" />
+            <XMetric type="followers" />
+            <XMetric type="following" />
           </div>
           <div className="grid w-full grid-cols-1 gap-4 py-2 sm:grid-cols-2">
-            <Twitter type="total_tweets" />
+            <XMetric type="total_posts" />
             <Analytics />
           </div>
         </div>
@@ -55,7 +55,7 @@ export default function Stats() {
           </p>
           <a
             className="text-md mt-4 rounded-full border px-8 py-2 text-center font-normal text-blush-body transition-colors hover:border-green-600 hover:bg-green-600 hover:text-white dark:text-gray-200"
-            href="https://twitter.com/messages/compose?recipient_id=4302974298&text=Hey Harsh, you should listen to:"
+            href="https://x.com/messages/compose?recipient_id=4302974298&text=Hey Harsh, you should listen to:"
             data-screen-name="@harshshah_15"
             target="_blank"
             rel="noreferrer noopener"

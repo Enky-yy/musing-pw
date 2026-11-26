@@ -13,7 +13,7 @@ const siteMetadata = {
   socialBanner: '/static/images/twitter-card.png',
   email: 'shahharsh4653@gmail.com',
   github: 'https://github.com/Enky-yy',
-  twitter: 'https://X.com/harshshah_15',
+  x: 'https://x.com/harshshah_15',
   linkedin: 'https://www.linkedin.com/in/harshvardhanshah1510',
   website: 'https://harsh-shah.is-a.dev',
   locale: 'en-US',
@@ -46,7 +46,7 @@ const siteMetadata = {
     },
   },
   socialAccount: {
-    twitter: 'harshshah_15',
+    x: 'harshshah_15',
   },
 }
 

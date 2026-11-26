@@ -4,23 +4,11 @@ import Link from '@/components/Link'
 import Experience from '@/components/Experience'
 import experienceData from '@/data/experienceData'
 import { RoughNotation } from 'react-rough-notation'
-import { AiOutlineLinkedin, AiOutlineTwitter } from 'react-icons/ai'
-import { AiOutlineGithub } from 'react-icons/ai'
+import { AiOutlineLinkedin, AiOutlineGithub } from 'react-icons/ai'
 
 export default function AuthorLayout({ children, frontMatter }) {
-  const {
-    name,
-    avatar,
-    occupation,
-    company,
-    email,
-    twitter,
-    linkedin,
-    github,
-    text1,
-    text2,
-    text3,
-  } = frontMatter
+  const { name, avatar, occupation, company, email, x, linkedin, github, text1, text2, text3 } =
+    frontMatter
 
   return (
     <>
@@ -48,13 +36,13 @@ export default function AuthorLayout({ children, frontMatter }) {
             <div className="mx-auto flex flex-col justify-center gap-1 pt-3 text-center  ">
               {/* <div className="mx-auto mb-3 ">
                 <a
-                  className=" mb-1 rounded-full border px-8 py-2   text-center text-sm font-light text-blush-body transition-colors hover:border-[#1DA1F2] hover:bg-[#1DA1F2] hover:text-white hover:shadow dark:text-white"
-                  href="https://twitter.com/messages/compose?recipient_id=4302974298&text=Hey Harsh"
+                  className=" mb-1 rounded-full border px-8 py-2   text-center text-sm font-light text-blush-body transition-colors hover:border-black hover:bg-black hover:text-white hover:shadow dark:text-white"
+                  href="https://x.com/messages/compose?recipient_id=4302974298&text=Hey Harsh"
                   data-screen-name="@harshshah_15"
                   target="_blank"
                   rel="noreferrer noopener"
                 >
-                  <AiOutlineTwitter className="mb-0.5 mr-2 inline h-5 w-5" />
+                  <span className="mb-0.5 mr-2 inline-block font-bold">𝕏</span>
                   Say Hi!
                 </a>
               </div> */}

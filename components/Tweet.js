@@ -16,11 +16,11 @@ export default function Tweet({
   public_metrics,
   referenced_tweets,
 }) {
-  const authorUrl = `https://twitter.com/${author.username}`
-  const likeUrl = `https://twitter.com/intent/like?tweet_id=${id}`
-  const retweetUrl = `https://twitter.com/intent/retweet?tweet_id=${id}`
-  const replyUrl = `https://twitter.com/intent/tweet?in_reply_to=${id}`
-  const tweetUrl = `https://twitter.com/${author.username}/status/${id}`
+  const authorUrl = `https://x.com/${author.username}`
+  const likeUrl = `https://x.com/intent/like?tweet_id=${id}`
+  const retweetUrl = `https://x.com/intent/retweet?tweet_id=${id}`
+  const replyUrl = `https://x.com/intent/tweet?in_reply_to=${id}`
+  const tweetUrl = `https://x.com/${author.username}/status/${id}`
   const createdAt = new Date(created_at)
 
   const formattedText = text.replace(/https:\/\/[\n\S]+/g, '').replace('&amp;', '&')
@@ -67,12 +67,22 @@ export default function Tweet({
             @{author.username}
           </span>
         </a>
-        <a className="ml-auto" href={authorUrl} target="_blank" rel="noopener noreferrer">
-          <svg viewBox="328 355 335 276" height="24" width="24" xmlns="http://www.w3.org/2000/svg">
-            <path
-              d="M 630, 425    A 195, 195 0 0 1 331, 600    A 142, 142 0 0 0 428, 570    A  70,  70 0 0 1 370, 523    A  70,  70 0 0 0 401, 521    A  70,  70 0 0 1 344, 455    A  70,  70 0 0 0 372, 460    A  70,  70 0 0 1 354, 370    A 195, 195 0 0 0 495, 442    A  67,  67 0 0 1 611, 380    A 117, 117 0 0 0 654, 363    A  65,  65 0 0 1 623, 401    A 117, 117 0 0 0 662, 390    A  65,  65 0 0 1 630, 425    Z"
-              style={{ fill: '#3BA9EE' }}
-            />
+        <a
+          className="ml-auto"
+          href={authorUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="X"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            height="20"
+            width="20"
+            fill="currentColor"
+            className="text-blush-ink dark:text-gray-100"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
           </svg>
         </a>
       </div>

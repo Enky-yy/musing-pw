@@ -94,14 +94,16 @@ export default function PostLayout({ frontMatter, authorDetails, next, prev, chi
                       <dl className="whitespace-nowrap text-sm font-medium leading-5">
                         <dt className="sr-only">Name</dt>
                         <dd className="text-blush-ink dark:text-gray-100">{author.name}</dd>
-                        <dt className="sr-only">Twitter</dt>
+                        <dt className="sr-only">X</dt>
                         <dd>
-                          {author.twitter && (
+                          {(author.x || author.twitter) && (
                             <Link
-                              href={author.twitter}
+                              href={author.x || author.twitter}
                               className="text-primary-500 hover:text-primary-600 dark:hover:text-primary-400"
                             >
-                              {author.twitter.replace('https://twitter.com/', '@')}
+                              {(author.x || author.twitter)
+                                .replace('https://x.com/', '@')
+                                .replace('https://twitter.com/', '@')}
                               <svg
                                 xmlns="http://www.w3.org/2000/svg"
                                 viewBox="0 0 24 24"
@@ -131,15 +133,17 @@ export default function PostLayout({ frontMatter, authorDetails, next, prev, chi
                   <TwitterShareButton
                     url={postUrl}
                     title={title}
-                    via={siteMetadata.socialAccount.twitter}
-                    className="flex items-center overflow-hidden rounded-full !bg-[#1da1f2] hover:scale-110"
+                    via={siteMetadata.socialAccount.x || siteMetadata.socialAccount.twitter}
+                    className="flex items-center overflow-hidden rounded-full !bg-black hover:scale-110"
                   >
-                    <SocialIcon
-                      network="twitter"
-                      style={{ height: 35, width: 35 }}
-                      fgColor="#fff"
-                      bgColor="#1da1f2"
-                    />
+                    <span
+                      className="flex h-[35px] w-[35px] items-center justify-center rounded-full bg-black text-white"
+                      aria-label="Share on X"
+                    >
+                      <svg viewBox="0 0 24 24" className="h-4 w-4 fill-current" aria-hidden="true">
+                        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                      </svg>
+                    </span>
                   </TwitterShareButton>
                   <FacebookShareButton
                     url={postUrl}

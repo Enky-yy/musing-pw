@@ -21,7 +21,6 @@ import {
   CalendarIcon,
   PersonIcon,
   ArchiveIcon,
-  TwitterLogoIcon,
   RocketIcon,
   ChatBubbleIcon,
   EnterIcon,
@@ -394,7 +393,7 @@ export default function DropMenu() {
                     )}
                   >
                     <div className="flex flex-row">
-                      <TwitterLogoIcon className="mr-4 mt-0.5" /> Tweets
+                      <span className="mr-4 mt-0.5 font-bold">𝕏</span> Posts
                     </div>
                   </a>
                 </Link>
