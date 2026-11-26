@@ -56,7 +56,7 @@ export default function Stats() {
           <a
             className="text-md mt-4 rounded-full border px-8 py-2 text-center font-normal text-blush-body transition-colors hover:border-green-600 hover:bg-green-600 hover:text-white dark:text-gray-200"
             href="https://twitter.com/messages/compose?recipient_id=4302974298&text=Hey Harsh, you should listen to:"
-            data-screen-name="@HarshShah1510"
+            data-screen-name="@harshshah_15"
             target="_blank"
             rel="noreferrer noopener"
           >

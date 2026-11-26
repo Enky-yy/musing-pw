@@ -3,7 +3,7 @@ import { getUser } from '@/lib/twitter'
 
 export default async (_, res) => {
   try {
-    const response = await getUser('HarshShah1510')
+    const response = await getUser('harshshah_15')
 
     if (!response || !response.data) {
       return res.status(200).json({ user: null })

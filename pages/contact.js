@@ -14,11 +14,7 @@ const Contact = () => {
           <ul className="font-semi-bold flex flex-col space-y-4">
             <ContactLink href="mailto:shahharsh4653@gmail.com" title="gmail" icon="shahharsh4653" />
             <ContactLink href="https://github.com/Enky-yy" title="github" icon="Enky-yy" />
-            <ContactLink
-              href="https://twitter.com/HarshShah1510"
-              title="twitter"
-              icon="HarshShah1510"
-            />
+            <ContactLink href="https://x.com/harshshah_15" title="X" icon="harshshah_15" />
             <ContactLink
               href="https://www.linkedin.com/in/harshvardhanshah1510/"
               title="linkedin"
